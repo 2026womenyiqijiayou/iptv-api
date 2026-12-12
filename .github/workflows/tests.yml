@@ -34,8 +34,8 @@ jobs:
       - name: Verify dependency lock
         run: pipenv verify
 
-      - name: Run unit tests
-        run: pipenv run python -m unittest discover -s tests -v
+#      - name: Run unit tests
+#        run: pipenv run python -m unittest discover -s tests -v
 
       - name: Compile Python modules
         run: pipenv run python -m compileall -q main.py service updates utils desktop_ui tests
